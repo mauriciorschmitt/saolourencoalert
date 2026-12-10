@@ -137,6 +137,19 @@ footer li{margin-bottom:6px;max-width:74ch}
 .assinatura img{display:block;width:min(300px,80vw);height:auto}
 @media (prefers-color-scheme:dark){.assinatura img{filter:brightness(0) invert(1) opacity(.9)}}
 </style>
+
+<!-- instalação no celular (PWA): manifesto, ícones e registro do service worker -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#12303A" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1C21" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icone-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Represa SL">
+<meta name="mobile-web-app-capable" content="yes">
+<script src="pwa.js" defer></script>
 </head>
 <body>
 <div class="wrap" id="app"><p class="sub">Carregando…</p></div>

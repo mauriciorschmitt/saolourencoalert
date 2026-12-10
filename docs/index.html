@@ -174,7 +174,30 @@ footer li{margin-bottom:6px;max-width:74ch}
   text-decoration:none;color:var(--muted);font-size:13px;text-align:center}
 .assinatura img{display:block;width:min(300px,80vw);height:auto}
 @media (prefers-color-scheme:dark){.assinatura img{filter:brightness(0) invert(1) opacity(.9)}}
+
+/* Em telas estreitas a coluna de minigráfico estourava a largura do celular e
+   fazia o navegador encolher a página inteira (shrink-to-fit). O minigráfico é
+   redundante: a série completa aparece no gráfico logo abaixo da tabela. */
+@media (max-width:470px){
+  table th:nth-child(2), table td:nth-child(2){display:none}
+  th{padding-right:8px}
+  td{padding-right:8px;font-size:13.5px}
+  td .desc{display:block}
+}
 </style>
+
+<!-- instalação no celular (PWA): manifesto, ícones e registro do service worker -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#12303A" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1C21" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icone-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Represa SL">
+<meta name="mobile-web-app-capable" content="yes">
+<script src="pwa.js" defer></script>
 </head>
 <body>
 <div class="wrap" id="app">

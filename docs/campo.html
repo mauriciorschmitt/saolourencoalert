@@ -49,6 +49,8 @@ textarea{resize:vertical;min-height:70px}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--water);
   outline-offset:1px;border-color:var(--water)}
 .dupla{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+/* celulares bem estreitos (iPhone SE): duas colunas estouravam a largura */
+@media (max-width:359px){.dupla{grid-template-columns:1fr}}
 
 /* categorias como cartões tocáveis */
 .cats{display:grid;gap:9px}
@@ -79,6 +81,19 @@ button:disabled{opacity:.5;cursor:not-allowed}
 .passos ol{margin:6px 0 0;padding-left:20px} .passos li{margin-bottom:5px}
 .erro{color:var(--alert);font-size:14px;margin-top:10px}
 </style>
+
+<!-- instalação no celular (PWA): manifesto próprio, para o formulário de campo
+     virar um aplicativo separado do painel na tela de início -->
+<link rel="manifest" href="manifest-campo.json">
+<meta name="theme-color" content="#1F3A2A">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icone-campo-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon-campo.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Campo SL">
+<meta name="mobile-web-app-capable" content="yes">
+<script src="pwa.js" defer></script>
 </head>
 <body>
 <div class="wrap">

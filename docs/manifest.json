@@ -1,0 +1,52 @@
+{
+  "id": "/",
+  "name": "Monitora Mafra — Represa São Lourenço",
+  "short_name": "Represa SL",
+  "description": "Monitoramento automatizado da qualidade da água e das macrófitas da Represa São Lourenço, Mafra (SC), com imagens Sentinel-1 e Sentinel-2 do programa Copernicus.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "any",
+  "background_color": "#EDF0EF",
+  "theme_color": "#12303A",
+  "categories": ["education", "utilities", "government"],
+  "icons": [
+    {
+      "src": "icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icone-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Índices e série completa",
+      "short_name": "Índices",
+      "description": "Explicação de cada índice e a tabela com todas as passagens.",
+      "url": "./indicadores.html",
+      "icons": [{ "src": "icone-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Macrófitas e imagens",
+      "short_name": "Macrófitas",
+      "description": "Painel de macrófitas aquáticas e imagens de satélite.",
+      "url": "./macrofitas.html",
+      "icons": [{ "src": "icone-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

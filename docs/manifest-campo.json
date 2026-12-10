@@ -1,0 +1,36 @@
+{
+  "id": "/campo",
+  "name": "Campo — Represa São Lourenço",
+  "short_name": "Campo SL",
+  "description": "Formulário de registro de observações de campo da Represa São Lourenço. Uso interno da equipe do projeto.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./campo.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "portrait",
+  "background_color": "#F4F6F4",
+  "theme_color": "#1F3A2A",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {
+      "src": "icone-campo-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icone-campo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icone-campo-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
