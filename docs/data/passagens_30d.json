@@ -1,22 +1,9 @@
 {
   "schema_version": "3.0",
-  "run_id": "4f09569e-471f-4e76-a77d-5e7a74555626",
-  "updated_at": "2026-12-11T02:44:35.446647+00:00",
+  "run_id": "efcea8b2-8097-441b-8dca-29c54752caf6",
+  "updated_at": "2026-12-15T06:49:17.592965+00:00",
   "lookback_days": 30,
   "scenes": [
-    {
-      "date": "2026-11-14",
-      "ndvi": -0.1302330940856113,
-      "ndwi": 0.19799133527218715,
-      "ndmi": -0.013003667607160888,
-      "cloud_pct": 53.5,
-      "valid_fraction": 0.4647,
-      "best": true,
-      "zscore": 0.1387,
-      "status": "NORMAL",
-      "confianca": "MEDIA",
-      "has_image": true
-    },
     {
       "date": "2026-11-16",
       "ndvi": -0.21709495937367917,
@@ -24,7 +11,7 @@
       "ndmi": 0.038358013919801565,
       "cloud_pct": 83.1,
       "valid_fraction": 0.1689,
-      "best": false,
+      "best": true,
       "zscore": -0.541,
       "status": "NORMAL",
       "confianca": "BAIXA",

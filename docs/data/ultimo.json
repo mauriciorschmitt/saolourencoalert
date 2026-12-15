@@ -1,16 +1,16 @@
 {
   "schema_version": "3.0",
-  "run_id": "4f09569e-471f-4e76-a77d-5e7a74555626",
-  "updated_at": "2026-12-11T02:44:35.446647+00:00",
-  "date": "2026-11-14",
-  "ndvi": -0.1302330940856113,
-  "ndwi": 0.19799133527218715,
-  "ndmi": -0.013003667607160888,
-  "cloud_pct": 53.5,
-  "valid_fraction": 0.4647,
-  "zscore": 0.1387,
+  "run_id": "efcea8b2-8097-441b-8dca-29c54752caf6",
+  "updated_at": "2026-12-15T06:49:17.592965+00:00",
+  "date": "2026-11-16",
+  "ndvi": -0.21709495937367917,
+  "ndwi": 0.2949729090878969,
+  "ndmi": 0.038358013919801565,
+  "cloud_pct": 83.1,
+  "valid_fraction": 0.1689,
+  "zscore": -0.541,
   "status": "NORMAL",
-  "confianca": "MEDIA",
+  "confianca": "BAIXA",
   "confianca_limiares": {
     "alta": 0.7,
     "media": 0.3
@@ -19,7 +19,7 @@
   "alerta_confirmado": "NAO",
   "persistencia_exigida": true,
   "persistencia_nota": "Alerta só é confirmado quando duas observações qualificadas consecutivas ultrapassam o limiar. Pico isolado de NDVI é sinal típico de nuvem residual, não de expansão de vegetação.",
-  "notificado": true,
+  "notificado": false,
   "cloud_threshold": 10,
   "cloud_note": "Cobertura estimada pela máscara SCL na área de estudo; 10% é apenas referência e não bloqueia o envio."
 }
