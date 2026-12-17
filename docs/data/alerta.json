@@ -4,12 +4,12 @@
     {
       "id": "radar",
       "nome": "Radar",
-      "data": "2026-12-11",
+      "data": "2026-12-16",
       "nivel": "NORMAL",
       "valida": true,
       "texto": "normal",
-      "area_ha": 7.94,
-      "z": -1.974
+      "area_ha": 11.89,
+      "z": 0.1
     },
     {
       "id": "agua",
@@ -34,36 +34,36 @@
     }
   ],
   "crescimento": {
-    "ha_semana": -0.44,
-    "desde": "2026-11-22",
-    "ate": "2026-12-11",
+    "ha_semana": 1.31,
+    "desde": "2026-11-29",
+    "ate": "2026-12-16",
     "passagens": 4,
     "acelerado": false
   },
   "motivos": [],
   "clima": {
-    "atualizado_em": "2026-12-15T06:49:10.627755+00:00",
-    "data": "2026-12-15",
+    "atualizado_em": "2026-12-17T15:53:14.470610+00:00",
+    "data": "2026-12-17",
     "condicao": "FAVORAVEL",
     "fatores": [
       "chuva"
     ],
     "chuva": {
       "dias": 90,
-      "mm": 635.0,
-      "normal_mm": 441.0,
-      "pct_normal": 144.0,
-      "z": 1.4
+      "mm": 645.0,
+      "normal_mm": 444.0,
+      "pct_normal": 145.0,
+      "z": 1.48
     },
     "temperatura": {
       "dias": 30,
-      "media_c": 20.0,
-      "normal_c": 19.5,
-      "z": 0.78
+      "media_c": 20.3,
+      "normal_c": 19.8,
+      "z": 0.69
     },
     "previsao_7d": {
-      "media_c": 21.1,
-      "normal_c": 20.5
+      "media_c": 22.3,
+      "normal_c": 20.8
     },
     "fonte": "Open-Meteo: previsão (situação atual) e reanálise ERA5 2016–2024 (normais)",
     "nota": "Contexto, não alerta. Chuva forte leva nutrientes à represa e calor acelera o crescimento das macrófitas; a relação com infestações foi observada em um único evento (2025)."
@@ -79,6 +79,6 @@
       "nivel": "NORMAL"
     }
   ],
-  "atualizado_em": "2026-12-15T06:49:17.795338+00:00",
+  "atualizado_em": "2026-12-17T15:53:17.496630+00:00",
   "ultimo_aviso_em": "2026-12-07T23:00:21.320443+00:00"
 }
