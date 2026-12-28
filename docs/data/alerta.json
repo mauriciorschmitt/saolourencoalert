@@ -14,23 +14,23 @@
     {
       "id": "agua",
       "nome": "Qualidade da água",
-      "data": "2026-10-20",
+      "data": "2026-12-26",
       "nivel": "NORMAL",
-      "valida": false,
+      "valida": true,
       "texto": "normal",
-      "indices": "fai"
+      "indices": ""
     },
     {
       "id": "macrofitas",
       "nome": "Macrófitas (NDVI)",
-      "data": "2026-11-14",
+      "data": "2026-12-26",
       "nivel": "NORMAL",
       "texto": "normal",
-      "confianca": "MEDIA",
-      "valida": false,
-      "z": 0.1387,
-      "ndvi": -0.1302330940856113,
-      "nuvens_pct": 53.5
+      "confianca": "ALTA",
+      "valida": true,
+      "z": -0.34,
+      "ndvi": -0.3395121936567002,
+      "nuvens_pct": 0.0
     }
   ],
   "crescimento": {
@@ -42,28 +42,29 @@
   },
   "motivos": [],
   "clima": {
-    "atualizado_em": "2026-12-24T16:37:36.441473+00:00",
-    "data": "2026-12-24",
-    "condicao": "FAVORAVEL",
+    "atualizado_em": "2026-12-28T20:10:00.678966+00:00",
+    "data": "2026-12-28",
+    "condicao": "MUITO_FAVORAVEL",
     "fatores": [
-      "chuva"
+      "chuva",
+      "calor"
     ],
     "chuva": {
       "dias": 90,
-      "mm": 636.0,
+      "mm": 660.0,
       "normal_mm": 455.0,
-      "pct_normal": 140.0,
-      "z": 1.51
+      "pct_normal": 145.0,
+      "z": 1.86
     },
     "temperatura": {
       "dias": 30,
-      "media_c": 20.7,
-      "normal_c": 20.2,
-      "z": 0.73
+      "media_c": 21.5,
+      "normal_c": 20.4,
+      "z": 1.48
     },
     "previsao_7d": {
-      "media_c": 23.8,
-      "normal_c": 21.0
+      "media_c": 22.3,
+      "normal_c": 21.1
     },
     "fonte": "Open-Meteo: previsão (situação atual) e reanálise ERA5 2016–2024 (normais)",
     "nota": "Contexto, não alerta. Chuva forte leva nutrientes à represa e calor acelera o crescimento das macrófitas; a relação com infestações foi observada em um único evento (2025)."
@@ -79,6 +80,6 @@
       "nivel": "NORMAL"
     }
   ],
-  "atualizado_em": "2026-12-24T16:37:39.205419+00:00",
-  "ultimo_aviso_em": "2026-12-21T19:11:21.445644+00:00"
+  "atualizado_em": "2026-12-28T20:10:05.811543+00:00",
+  "ultimo_aviso_em": "2026-12-28T20:10:05.811543+00:00"
 }

@@ -1,20 +1,20 @@
 {
   "schema_version": "3.0",
-  "run_id": "efcea8b2-8097-441b-8dca-29c54752caf6",
-  "updated_at": "2026-12-15T06:49:17.592965+00:00",
+  "run_id": "4102ce13-9bcf-4497-8c52-f81b8d03288a",
+  "updated_at": "2026-12-28T20:10:05.651329+00:00",
   "lookback_days": 30,
   "scenes": [
     {
-      "date": "2026-11-16",
-      "ndvi": -0.21709495937367917,
-      "ndwi": 0.2949729090878969,
-      "ndmi": 0.038358013919801565,
-      "cloud_pct": 83.1,
-      "valid_fraction": 0.1689,
+      "date": "2026-12-26",
+      "ndvi": -0.3395121936567002,
+      "ndwi": 0.3922743599616593,
+      "ndmi": 0.306896901045027,
+      "cloud_pct": 0.0,
+      "valid_fraction": 1.0,
       "best": true,
-      "zscore": -0.541,
+      "zscore": -0.34,
       "status": "NORMAL",
-      "confianca": "BAIXA",
+      "confianca": "ALTA",
       "has_image": true
     }
   ]
