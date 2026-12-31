@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-28T20:10:00.678966+00:00",
-  "data": "2026-12-28",
+  "atualizado_em": "2026-12-31T17:20:25.321786+00:00",
+  "data": "2026-12-31",
   "condicao": "MUITO_FAVORAVEL",
   "fatores": [
     "chuva",
@@ -8,20 +8,20 @@
   ],
   "chuva": {
     "dias": 90,
-    "mm": 660.0,
-    "normal_mm": 455.0,
-    "pct_normal": 145.0,
-    "z": 1.86
+    "mm": 641.0,
+    "normal_mm": 449.0,
+    "pct_normal": 143.0,
+    "z": 1.89
   },
   "temperatura": {
     "dias": 30,
-    "media_c": 21.5,
-    "normal_c": 20.4,
-    "z": 1.48
+    "media_c": 21.8,
+    "normal_c": 20.5,
+    "z": 1.78
   },
   "previsao_7d": {
-    "media_c": 22.3,
-    "normal_c": 21.1
+    "media_c": 21.8,
+    "normal_c": 21.2
   },
   "fonte": "Open-Meteo: previsão (situação atual) e reanálise ERA5 2016–2024 (normais)",
   "nota": "Contexto, não alerta. Chuva forte leva nutrientes à represa e calor acelera o crescimento das macrófitas; a relação com infestações foi observada em um único evento (2025)."
